@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Writing — Chase Carstensen</title>
+  <meta name="description" content="Unfiltered thoughts, passion projects, and cool math by Chase Carstensen.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body class="studio-page">
+
+  <header class="studio-header">
+    <a class="back-link" href="index.html">← Back to Index</a>
+    <div class="studio-mark">Chase Carstensen &middot; Studio</div>
+  </header>
+
+  <section class="studio-hero">
+    <div class="studio-hero-copy">
+      <h1>Writing</h1>
+      <p>A space for unfiltered thoughts, passion projects, and cool math.</p>
+    </div>
+    <div class="studio-hero-art" aria-hidden="true">
+      <svg viewBox="0 0 420 300" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;display:block">
+        <rect width="420" height="300" fill="#38B6FF"/>
+        <polygon points="0,195 420,175 420,300 0,300" fill="#FFE01B"/>
+        <polygon points="0,195 190,174 420,175 420,188 0,202" fill="#00A86B"/>
+        <polygon points="150,192 292,182 420,255 420,300 240,300" fill="#0A0A0C" opacity="0.22"/>
+        <path d="M 150 192 L 150 42 L 292 42 L 292 182 L 258 184 L 258 112 A 37 37 0 0 0 184 112 L 184 190 Z" fill="#0A0A0C"/>
+        <path d="M 184 190 L 184 112 A 37 37 0 0 1 258 112 L 258 184 Z" fill="#FAF9F5"/>
+        <circle cx="96" cy="70" r="18" fill="#FAF9F5" stroke="#0A0A0C" stroke-width="2"/>
+      </svg>
+    </div>
+  </section>
+
+  <div class="studio-filters" id="studioFilters" role="tablist" aria-label="Filter entries">
+    <button type="button" class="filter-btn active" data-filter="all">All</button>
+    <button type="button" class="filter-btn" data-filter="writing">Writing</button>
+    <button type="button" class="filter-btn" data-filter="projects">Projects</button>
+    <button type="button" class="filter-btn" data-filter="math">Math</button>
+  </div>
+
+  <main class="studio-grid-wrap">
+    <div class="studio-cards" id="studioCards"></div>
+  </main>
+
+  <!-- Reading / Viewing Drawer -->
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTag">
+    <div>
+      <div class="drawer-top">
+        <span class="drawer-tag" id="drawerTag">STUDIO</span>
+        <button type="button" class="close-btn" id="closeDrawerBtn">ESC / CLOSE</button>
+      </div>
+      <div id="drawerBody"></div>
+    </div>
+    <div class="drawer-links" id="drawerLinks" style="display:none"></div>
+  </aside>
+
+  <script type="module" src="src/js/studio.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chase Carstensen — ML Engineering &amp; Mathematics</title>
+  <meta name="description" content="Chase Carstensen — Machine Learning Engineering, Combinatorial Optimization, and Writing. M.S. AI at Boston University; B.S. CS & Math at WPI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body class="home-page">
+
+  <main class="cubist-stage" id="cubistStage" aria-label="Portfolio index"></main>
+
+  <!-- Slide-over Dossier / Archive Drawer -->
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTag">
+    <div>
+      <div class="drawer-top">
+        <span class="drawer-tag" id="drawerTag">INDEX</span>
+        <button type="button" class="close-btn" id="closeDrawerBtn">ESC / CLOSE</button>
+      </div>
+      <div id="drawerBody"></div>
+    </div>
+    <div class="drawer-links" id="drawerLinks"></div>
+  </aside>
+
+  <script type="module" src="src/js/app.js"></script>
+</body>
+</html>
